@@ -1,0 +1,262 @@
+[
+  {
+    "model": "series.serie",
+    "pk": 1,
+    "fields": {
+      "name": "Dark",
+      "release_date": "2017-12-01",
+      "rating": 5,
+      "category": "drama"
+    }
+  },
+  {
+    "model": "series.serie",
+    "pk": 2,
+    "fields": {
+      "name": "Brooklyn Nine-Nine",
+      "release_date": "2013-09-17",
+      "rating": 4,
+      "category": "comedy"
+    }
+  },
+  {
+    "model": "series.serie",
+    "pk": 3,
+    "fields": {
+      "name": "The Walking Dead",
+      "release_date": "2010-10-31",
+      "rating": 4,
+      "category": "horror"
+    }
+  },
+  {
+    "model": "series.serie",
+    "pk": 4,
+    "fields": {
+      "name": "Lost",
+      "release_date": "2014-09-22",
+      "rating": 5,
+      "category": "drama"
+    }
+  },
+  {
+    "model": "series.serie",
+    "pk": 5,
+    "fields": {
+      "name": "Breaking Bad",
+      "release_date": "2008-01-20",
+      "rating": 5,
+      "category": "drama"
+    }
+  },
+  {
+    "model": "series.serie",
+    "pk": 6,
+    "fields": {
+      "name": "The Office",
+      "release_date": "2005-03-24",
+      "rating": 4,
+      "category": "comedy"
+    }
+  },
+  {
+    "model": "series.serie",
+    "pk": 7,
+    "fields": {
+      "name": "Vikings",
+      "release_date": "2013-03-03",
+      "rating": 5,
+      "category": "action"
+    }
+  },
+  {
+    "model": "series.serie",
+    "pk": 8,
+    "fields": {
+      "name": "Stranger Things",
+      "release_date": "2016-07-15",
+      "rating": 5,
+      "category": "horror"
+    }
+  },
+  {
+    "model": "tienda.categoria",
+    "pk": 1,
+    "fields": {
+      "nombre": "Gaseosas",
+      "pub_date": "2026-11-09T03:33:18.642898+00:00",
+      "foto": "categorias/categoria_gaseosas.png"
+    }
+  },
+  {
+    "model": "tienda.categoria",
+    "pk": 2,
+    "fields": {
+      "nombre": "Snacks",
+      "pub_date": "2026-11-09T03:34:05.556701+00:00",
+      "foto": "categorias/categoria_snacks.png"
+    }
+  },
+  {
+    "model": "tienda.categoria",
+    "pk": 3,
+    "fields": {
+      "nombre": "Galletas",
+      "pub_date": "2026-11-09T03:34:12.483624+00:00",
+      "foto": "categorias/categoria_galletas.png"
+    }
+  },
+  {
+    "model": "tienda.categoria",
+    "pk": 4,
+    "fields": {
+      "nombre": "Chocolates",
+      "pub_date": "2026-11-09T03:34:22.635340+00:00",
+      "foto": "categorias/categoria_chocolates.png"
+    }
+  },
+  {
+    "model": "tienda.producto",
+    "pk": 1,
+    "fields": {
+      "categoria": 1,
+      "nombre": "Fanta 500ml",
+      "precio": "1.80",
+      "stock": 10,
+      "pub_date": "2026-11-09T03:42:24+00:00",
+      "foto": "productos/Fanta500ml.png"
+    }
+  },
+  {
+    "model": "tienda.producto",
+    "pk": 2,
+    "fields": {
+      "categoria": 1,
+      "nombre": "Coca Cola 500ml",
+      "precio": "2.50",
+      "stock": 10,
+      "pub_date": "2026-11-09T03:43:50+00:00",
+      "foto": "productos/producto_coca_cola_500ml.png"
+    }
+  },
+  {
+    "model": "tienda.producto",
+    "pk": 3,
+    "fields": {
+      "categoria": 1,
+      "nombre": "7up 500ml",
+      "precio": "1.70",
+      "stock": 10,
+      "pub_date": "2026-11-09T03:44:18+00:00",
+      "foto": "productos/producto_7up_500ml.png"
+    }
+  },
+  {
+    "model": "tienda.producto",
+    "pk": 4,
+    "fields": {
+      "categoria": 2,
+      "nombre": "Cheetos",
+      "precio": "1.00",
+      "stock": 12,
+      "pub_date": "2026-11-09T03:45:21+00:00",
+      "foto": "productos/producto_cheetos.png"
+    }
+  },
+  {
+    "model": "tienda.producto",
+    "pk": 5,
+    "fields": {
+      "categoria": 2,
+      "nombre": "Chizito",
+      "precio": "1.00",
+      "stock": 12,
+      "pub_date": "2026-11-09T03:46:07+00:00",
+      "foto": "productos/producto_chizito.png"
+    }
+  },
+  {
+    "model": "tienda.producto",
+    "pk": 6,
+    "fields": {
+      "categoria": 3,
+      "nombre": "Picaras",
+      "precio": "1.00",
+      "stock": 12,
+      "pub_date": "2026-11-09T03:46:43+00:00",
+      "foto": "productos/producto_picaras.png"
+    }
+  },
+  {
+    "model": "tienda.producto",
+    "pk": 7,
+    "fields": {
+      "categoria": 3,
+      "nombre": "Coronita Fresa",
+      "precio": "0.70",
+      "stock": 12,
+      "pub_date": "2026-11-09T03:47:10+00:00",
+      "foto": "productos/producto_coronita_fresa.png"
+    }
+  },
+  {
+    "model": "tienda.producto",
+    "pk": 8,
+    "fields": {
+      "categoria": 4,
+      "nombre": "Princesa",
+      "precio": "1.50",
+      "stock": 8,
+      "pub_date": "2026-11-09T03:47:52+00:00",
+      "foto": "productos/producto_princesa.png"
+    }
+  },
+  {
+    "model": "tienda.producto",
+    "pk": 9,
+    "fields": {
+      "categoria": 4,
+      "nombre": "Sublime",
+      "precio": "1.50",
+      "stock": 8,
+      "pub_date": "2026-11-09T03:48:17+00:00",
+      "foto": "productos/producto_sublime.png"
+    }
+  },
+  {
+    "model": "tienda.producto",
+    "pk": 10,
+    "fields": {
+      "categoria": 4,
+      "nombre": "Triángulo",
+      "precio": "1.20",
+      "stock": 8,
+      "pub_date": "2026-11-09T03:48:43+00:00",
+      "foto": "productos/producto_triangulo.png"
+    }
+  },
+  {
+    "model": "tienda.producto",
+    "pk": 11,
+    "fields": {
+      "categoria": 1,
+      "nombre": "Inca Kola 500ml",
+      "precio": "2.50",
+      "stock": 15,
+      "pub_date": "2026-11-29T23:00:00+00:00",
+      "foto": ""
+    }
+  },
+  {
+    "model": "tienda.producto",
+    "pk": 12,
+    "fields": {
+      "categoria": 2,
+      "nombre": "Doritos 45g",
+      "precio": "2.00",
+      "stock": 20,
+      "pub_date": "2026-11-29T23:00:00+00:00",
+      "foto": ""
+    }
+  }
+]
